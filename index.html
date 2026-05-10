@@ -3,182 +3,272 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Water Animals – Privacy Policy</title>
+  <meta name="color-scheme" content="light only" />
+  <title>Water Pets – Privacy Policy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      color-scheme: light only;
+      --accent:      #5ecbff;
+      --accent-dark: #1ca7e8;
+      --text:        #2d2f35;
+      --muted:       #686c75;
+      --card-bg:     rgba(255,255,255,0.96);
+      --card-radius: 34px;
+      --card-shadow: 0 24px 70px rgba(60,176,226,0.16);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      background: #ffffff !important;
+    }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: #0a1628;
-      color: #e2eaf5;
+      font-family: 'Nunito', system-ui, sans-serif;
+      color: var(--text);
       min-height: 100vh;
+      background:
+        radial-gradient(circle at top left, rgba(94,203,255,0.20), transparent 34%),
+        linear-gradient(180deg, #ffffff 0%, #f4fcff 42%, #ffffff 100%) !important;
+      padding: 0 0 60px;
     }
 
-    header {
-      background: linear-gradient(135deg, #0d2244 0%, #123a6e 100%);
+    .site-header {
       text-align: center;
-      padding: 56px 24px 48px;
-      border-bottom: 1px solid #1e3a5f;
+      padding: 52px 24px 32px;
     }
 
-    header .icon {
-      font-size: 64px;
-      display: block;
-      margin-bottom: 16px;
+    .emoji-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 76px;
+      height: 76px;
+      background: linear-gradient(135deg, #e0f6ff 0%, #c6eeff 100%);
+      border-radius: 22px;
+      font-size: 38px;
+      box-shadow: 0 8px 28px rgba(94,203,255,0.28);
+      margin-bottom: 18px;
     }
 
-    header h1 {
-      font-size: 2.2rem;
-      font-weight: 700;
-      color: #ffffff;
+    .site-title {
+      font-size: clamp(2rem, 7vw, 3rem);
+      font-weight: 900;
       letter-spacing: -0.5px;
+      line-height: 1.1;
+      background: linear-gradient(135deg, var(--accent-dark) 0%, #0e85c4 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
     }
 
-    header p {
-      margin-top: 10px;
+    .site-subtitle {
+      margin-top: 8px;
       font-size: 1rem;
-      color: #7eb8f5;
-    }
-
-    main {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 48px 24px 80px;
-    }
-
-    section {
-      margin-bottom: 44px;
-    }
-
-    h2 {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: #7eb8f5;
-      margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid #1e3a5f;
+      color: var(--muted);
+      font-weight: 600;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    p {
-      font-size: 0.95rem;
-      color: #a8c4e0;
-      line-height: 1.7;
-      margin-bottom: 12px;
-    }
-
-    ul {
-      list-style: none;
-      padding: 0;
-    }
-
-    ul li {
-      font-size: 0.95rem;
-      color: #a8c4e0;
-      line-height: 1.7;
-      padding: 6px 0 6px 20px;
-      position: relative;
-    }
-
-    ul li::before {
-      content: "•";
-      position: absolute;
-      left: 0;
-      color: #2d7dd2;
     }
 
     .card {
-      background: #0f2240;
-      border: 1px solid #1e3a5f;
-      border-radius: 12px;
-      padding: 20px 22px;
+      background: var(--card-bg);
+      border-radius: var(--card-radius);
+      box-shadow: var(--card-shadow);
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 36px 48px;
+      border: 1px solid rgba(94,203,255,0.12);
     }
 
-    footer {
-      text-align: center;
-      padding: 24px;
-      color: #3d5a7a;
-      font-size: 0.85rem;
-      border-top: 1px solid #1e3a5f;
+    @media (max-width: 600px) {
+      .card { margin: 0 16px; padding: 28px 22px 36px; }
     }
+
+    .card h2 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--accent-dark);
+      margin: 36px 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card h2:first-child { margin-top: 0; }
+
+    .card h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 8px;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+      color: #fff;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .card p {
+      font-size: 1rem;
+      line-height: 1.75;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .section-divider {
+      border: none;
+      border-top: 1.5px solid rgba(94,203,255,0.18);
+      margin: 32px 0 0;
+    }
+
+    .contact-block {
+      margin-top: 36px;
+      background: linear-gradient(135deg, #e8f8ff 0%, #d6f1ff 100%);
+      border-radius: 20px;
+      padding: 26px 28px;
+      border: 1px solid rgba(94,203,255,0.20);
+    }
+
+    .contact-block h2 {
+      margin-top: 0 !important;
+    }
+
+    .contact-email {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent-dark);
+      text-decoration: none;
+      background: rgba(255,255,255,0.75);
+      padding: 10px 20px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(94,203,255,0.30);
+      transition: all 0.2s ease;
+      word-break: break-all;
+    }
+
+    .contact-email:hover, .contact-email:active {
+      background: #fff;
+      box-shadow: 0 4px 16px rgba(94,203,255,0.22);
+    }
+
+    .site-footer {
+      text-align: center;
+      padding: 32px 24px 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .pill-tag {
+      display: inline-block;
+      background: rgba(94,203,255,0.12);
+      color: var(--accent-dark);
+      border-radius: 30px;
+      padding: 4px 14px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .site-header { animation: fadeUp 0.55s ease both; }
+    .card        { animation: fadeUp 0.55s 0.1s ease both; }
   </style>
 </head>
 <body>
 
-<header>
-  <span class="icon">🐠</span>
-  <h1>Water Animals</h1>
-  <p>Privacy Policy &nbsp;·&nbsp; Last updated March 25, 2026</p>
-</header>
+  <header class="site-header">
+    <div class="emoji-badge">🐠</div>
+    <h1 class="site-title">Water Pets</h1>
+    <p class="site-subtitle">Privacy Policy</p>
+  </header>
 
-<main>
-
-  <section>
-    <h2>Overview</h2>
-    <p>Water Animals ("we", "our", or "the app") is committed to protecting your privacy. This policy explains what data the app collects, how it is used, and how it is stored. We collect only what is necessary to provide the app's features.</p>
-  </section>
-
-  <section>
-    <h2>Data We Collect</h2>
+  <main>
     <div class="card">
-      <ul>
-        <li><strong>Hydration logs</strong> — beverage type, volume, and timestamp entered by you</li>
-        <li><strong>Daily goals &amp; settings</strong> — your preferred goal, unit preference, reminder times, and habitat selection</li>
-        <li><strong>Animal collection state</strong> — which animals you have unlocked and your current streaks</li>
-        <li><strong>Approximate location</strong> — used only to fetch local weather data via Apple WeatherKit for hydration adjustments; never stored or shared</li>
-        <li><strong>Subscription status</strong> — whether you have an active Water Animals Pro subscription, verified through Apple's StoreKit</li>
-      </ul>
+
+      <span class="pill-tag">Legal Information</span>
+
+      <h2><span class="num">Intro</span> Our Commitment</h2>
+      <p>
+        <strong>Water Pets – Water Animals</strong> (the "App") treats your privacy as a top priority. This policy explains what data, if any, is collected when you use the App, and how it is handled.
+      </p>
+
+      <hr class="section-divider" />
+
+      <h2><span class="num">1</span> Personal Information</h2>
+      <p>
+        The App does <strong>not</strong> collect any personally identifiable information such as your name, email address, phone number, or location data. You can use the App freely and with confidence.
+      </p>
+
+      <hr class="section-divider" />
+
+      <h2><span class="num">2</span> Data Storage</h2>
+      <p>
+        Any game progress data — such as scores, settings, and unlocked content — is stored <strong>locally on your device only</strong>. This data is never uploaded to a server or shared with any third party.
+      </p>
+
+      <hr class="section-divider" />
+
+      <h2><span class="num">3</span> App Store Purchases</h2>
+      <p>
+        Any in-app purchases are processed securely through <strong>Apple's App Store</strong>. The developer never has access to your credit card or banking information. All payment handling is managed entirely by Apple.
+      </p>
+
+      <hr class="section-divider" />
+
+      <h2><span class="num">4</span> Analytics & Diagnostics</h2>
+      <p>
+        The App may use anonymous crash reports and usage statistics to improve performance and stability. These reports contain no personally identifiable information and are used solely to improve the App experience.
+      </p>
+
+      <hr class="section-divider" />
+
+      <h2><span class="num">5</span> Third-Party Services</h2>
+      <p>
+        The App does not integrate third-party advertising networks or sell any data to third parties. Your experience is private and untracked.
+      </p>
+
+      <hr class="section-divider" />
+
+      <h2><span class="num">6</span> Children's Privacy</h2>
+      <p>
+        Water Pets is designed to be safe for all ages. We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, please contact us and we will promptly delete it.
+      </p>
+
+      <hr class="section-divider" />
+
+      <h2><span class="num">7</span> Policy Updates</h2>
+      <p>
+        This privacy policy may be updated from time to time. Any changes will be reflected on this page. Continued use of the App after changes constitutes acceptance of the updated policy.
+      </p>
+
+      <div class="contact-block">
+        <h2 style="color: var(--accent-dark);">📬 Contact & Support</h2>
+        <p>If you have any questions about this privacy policy or need assistance, please reach out:</p>
+        <a class="contact-email" href="mailto:support.contact.ustoday@gmail.com">support.contact.ustoday@gmail.com</a>
+      </div>
+
     </div>
-  </section>
+  </main>
 
-  <section>
-    <h2>Data We Do Not Collect</h2>
-    <div class="card">
-      <ul>
-        <li>We do not collect your name, email address, or any account credentials</li>
-        <li>We do not collect precise GPS location</li>
-        <li>We do not use third-party analytics or advertising SDKs</li>
-        <li>We do not sell, share, or transfer your data to any third party</li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <h2>How Data Is Stored</h2>
-    <p>All hydration logs, settings, and animal collection data are stored locally on your device. Nothing is uploaded to external servers. If you delete the app, all locally stored data is removed.</p>
-  </section>
-
-  <section>
-    <h2>Apple WeatherKit</h2>
-    <p>The app uses Apple WeatherKit to retrieve your local weather conditions. This request is made directly through Apple's framework and is subject to Apple's own privacy policy. We do not receive, store, or log your location data at any point.</p>
-  </section>
-
-  <section>
-    <h2>In-App Purchases &amp; Subscriptions</h2>
-    <p>Purchases are processed entirely by Apple through StoreKit. We do not have access to your payment information. Subscription management (including cancellation) is handled through your Apple ID settings.</p>
-  </section>
-
-  <section>
-    <h2>Children's Privacy</h2>
-    <p>Water Animals does not knowingly collect any personal data from children under the age of 13. The app does not require account creation or any personal information to function.</p>
-  </section>
-
-  <section>
-    <h2>Changes to This Policy</h2>
-    <p>We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated date at the top. Continued use of the app after changes are posted constitutes acceptance of the revised policy.</p>
-  </section>
-
-  <section>
-    <h2>Related Policies</h2>
-    <a href="terms.html" style="color:#7eb8f5;font-size:0.9rem;text-decoration:none;">View Terms of Use →</a>
-  </section>
-
-</main>
-
-<footer>
-  &copy; 2026 Water Animals. All rights reserved.
-</footer>
+  <footer class="site-footer">
+    <p>© 2026 Water Pets – Water Animals. All rights reserved.</p>
+  </footer>
 
 </body>
 </html>
